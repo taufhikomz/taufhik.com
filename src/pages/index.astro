@@ -1,0 +1,466 @@
+---
+---
+
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Taufhik Hossain Tonmoy</title>
+    <meta
+      name="description"
+      content="Taufhik Hossain Tonmoy — Semiconductors, Microsystems and Sensors. Engineer and scientist specializing in semiconductor devices, micro- and nanofabrication, and sensing systems."
+    />
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        font-family: Arial, Helvetica, sans-serif;
+        background: #f8fafc;
+        color: #0f172a;
+        line-height: 1.7;
+      }
+
+      a {
+        color: inherit;
+      }
+
+      header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 22px 8%;
+        border-bottom: 1px solid #e2e8f0;
+        background: rgba(255, 255, 255, 0.92);
+        backdrop-filter: blur(10px);
+        position: sticky;
+        top: 0;
+        z-index: 10;
+      }
+
+      .site-name {
+        font-weight: 700;
+        font-size: 18px;
+      }
+
+      nav {
+        display: flex;
+        gap: 18px;
+        flex-wrap: wrap;
+        justify-content: flex-end;
+      }
+
+      nav a {
+        text-decoration: none;
+        color: #334155;
+        font-size: 14px;
+      }
+
+      nav a:hover {
+        color: #2563eb;
+      }
+
+      main {
+        max-width: 1120px;
+        margin: 0 auto;
+        padding: 76px 8% 40px;
+      }
+
+      section {
+        margin-bottom: 76px;
+      }
+
+      .hero {
+        padding: 42px 0 20px;
+      }
+
+      .eyebrow {
+        color: #2563eb;
+        text-transform: uppercase;
+        letter-spacing: 0.14em;
+        font-size: 13px;
+        font-weight: 700;
+        margin-bottom: 14px;
+      }
+
+      h1 {
+        font-size: clamp(42px, 7vw, 72px);
+        line-height: 1.05;
+        letter-spacing: -0.04em;
+        margin-bottom: 18px;
+      }
+
+      .tagline {
+        font-size: clamp(21px, 3vw, 30px);
+        color: #475569;
+        margin-bottom: 26px;
+      }
+
+      .hero p {
+        max-width: 760px;
+        font-size: 18px;
+        color: #334155;
+        margin-bottom: 32px;
+      }
+
+      .buttons {
+        display: flex;
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+
+      .button {
+        display: inline-block;
+        padding: 12px 22px;
+        border-radius: 999px;
+        text-decoration: none;
+        border: 1px solid #0f172a;
+        color: #0f172a;
+        transition: 0.2s ease;
+      }
+
+      .button.primary {
+        background: #0f172a;
+        color: #ffffff;
+      }
+
+      .button:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 10px 24px rgba(15, 23, 42, 0.12);
+      }
+
+      .section-header {
+        margin-bottom: 24px;
+      }
+
+      .section-number {
+        color: #2563eb;
+        font-weight: 700;
+        font-size: 14px;
+        letter-spacing: 0.12em;
+        margin-bottom: 6px;
+      }
+
+      h2 {
+        font-size: clamp(30px, 4vw, 42px);
+        letter-spacing: -0.03em;
+        line-height: 1.15;
+      }
+
+      h3 {
+        font-size: 20px;
+        margin-bottom: 10px;
+      }
+
+      p {
+        color: #334155;
+      }
+
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+        gap: 20px;
+      }
+
+      .card {
+        background: #ffffff;
+        padding: 26px;
+        border-radius: 20px;
+        border: 1px solid #e2e8f0;
+        box-shadow: 0 10px 30px rgba(15, 23, 42, 0.04);
+      }
+
+      .timeline {
+        display: grid;
+        gap: 16px;
+      }
+
+      .timeline-item {
+        display: grid;
+        grid-template-columns: 130px 1fr;
+        gap: 20px;
+        padding: 22px;
+        background: white;
+        border: 1px solid #e2e8f0;
+        border-radius: 18px;
+      }
+
+      .year {
+        font-weight: 700;
+        color: #2563eb;
+      }
+
+      .contact-box {
+        background: #0f172a;
+        color: white;
+        padding: 34px;
+        border-radius: 24px;
+      }
+
+      .contact-box p,
+      .contact-box a {
+        color: #e2e8f0;
+      }
+
+      .contact-links {
+        display: flex;
+        gap: 14px;
+        flex-wrap: wrap;
+        margin-top: 20px;
+      }
+
+      .contact-links a {
+        padding: 10px 16px;
+        border: 1px solid rgba(255, 255, 255, 0.28);
+        border-radius: 999px;
+        text-decoration: none;
+      }
+
+      footer {
+        margin-top: 90px;
+        padding: 60px 8%;
+        text-align: center;
+        border-top: 1px solid #e2e8f0;
+        background: #ffffff;
+        color: #64748b;
+      }
+
+      footer h3 {
+        color: #0f172a;
+        margin-bottom: 10px;
+        font-size: 24px;
+      }
+
+      footer p {
+        margin: 12px 0;
+      }
+
+      .footer-links {
+        margin: 26px 0;
+        display: flex;
+        gap: 24px;
+        justify-content: center;
+        flex-wrap: wrap;
+      }
+
+      .footer-links a {
+        text-decoration: none;
+        color: #2563eb;
+      }
+
+      .footer-links a:hover {
+        text-decoration: underline;
+      }
+
+      @media (max-width: 760px) {
+        header {
+          align-items: flex-start;
+          gap: 14px;
+          flex-direction: column;
+        }
+
+        nav {
+          justify-content: flex-start;
+        }
+
+        main {
+          padding-top: 48px;
+        }
+
+        .timeline-item {
+          grid-template-columns: 1fr;
+          gap: 6px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <header>
+      <a class="site-name" href="#top">Taufhik Hossain Tonmoy</a>
+      <nav aria-label="Main navigation">
+        <a href="#career">Career</a>
+        <a href="#expertise">Expertise</a>
+        <a href="#projects">Projects</a>
+        <a href="#publications">Publications</a>
+        <a href="#foundations">Foundations</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="eyebrow">Engineer • Scientist • Builder</div>
+        <h1>Taufhik Hossain Tonmoy</h1>
+        <div class="tagline">Semiconductors • Microsystems • Sensors</div>
+        <p>
+          Engineer and scientist specializing in semiconductor devices, micro- and
+          nanofabrication, and sensing systems. My work bridges fundamental research
+          and practical engineering to develop next-generation sensing platforms.
+        </p>
+        <div class="buttons">
+          <a class="button primary" href="#projects">View Projects</a>
+          <a class="button" href="#publications">Publications</a>
+          <a class="button" href="#contact">Contact</a>
+        </div>
+      </section>
+
+      <section id="career">
+        <div class="section-header">
+          <div class="section-number">01</div>
+          <h2>Career</h2>
+        </div>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="year">Foundations</div>
+            <div>
+              <h3>Engineering, technology and media projects</h3>
+              <p>
+                Early professional experience across engineering and technology-related
+                projects shaped my communication, project management and systems-thinking skills.
+              </p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="year">2019</div>
+            <div>
+              <h3>Moved to Germany</h3>
+              <p>
+                Began the next chapter of my academic and professional path in Dresden, Germany.
+              </p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="year">M.Sc.</div>
+            <div>
+              <h3>Nanoelectronic Systems</h3>
+              <p>
+                Developed a foundation in nanoelectronics, semiconductor systems and device technologies.
+              </p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="year">Ph.D.</div>
+            <div>
+              <h3>Semiconductor biosensors</h3>
+              <p>
+                Focused on field-effect transistor biosensors, nanofabrication and functional sensing platforms.
+              </p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="year">Now</div>
+            <div>
+              <h3>Postdoctoral research</h3>
+              <p>
+                Continuing research at the interface of semiconductor devices, sensing technologies and applied nanotechnology.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="expertise">
+        <div class="section-header">
+          <div class="section-number">02</div>
+          <h2>Expertise</h2>
+        </div>
+        <div class="grid">
+          <div class="card"><h3>Semiconductor Devices</h3><p>Device concepts, electrical measurements and sensor-oriented architectures.</p></div>
+          <div class="card"><h3>Micro- & Nanofabrication</h3><p>Lithography, thin films, etching and cleanroom-based process development.</p></div>
+          <div class="card"><h3>BioFETs & Biosensors</h3><p>Field-effect transistor platforms for label-free biomolecular detection.</p></div>
+          <div class="card"><h3>Surface Functionalization</h3><p>Chemical interfaces for connecting biological recognition layers with devices.</p></div>
+          <div class="card"><h3>Plasmonic Nanostructures</h3><p>Gold nanoparticle assemblies and optical sensing enhancement concepts.</p></div>
+          <div class="card"><h3>Measurement Systems</h3><p>Electrical characterization, sensing workflows and multiplexed readout concepts.</p></div>
+        </div>
+      </section>
+
+      <section id="projects">
+        <div class="section-header">
+          <div class="section-number">03</div>
+          <h2>Featured Projects</h2>
+        </div>
+        <div class="grid">
+          <div class="card">
+            <h3>Semiconductor BioFET Platform</h3>
+            <p>Silicon field-effect transistor biosensors for label-free biomolecular detection.</p>
+          </div>
+          <div class="card">
+            <h3>Gold Nanoparticle Assemblies</h3>
+            <p>Plasmonic nanoantenna structures for enhanced optical and sensing response.</p>
+          </div>
+          <div class="card">
+            <h3>Multiplexed Sensor Platforms</h3>
+            <p>Scalable sensor architectures for future portable diagnostic and analytical systems.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="publications">
+        <div class="section-header">
+          <div class="section-number">04</div>
+          <h2>Selected Publications</h2>
+        </div>
+        <div class="card">
+          <p>
+            Publications in semiconductor biosensors, plasmonics, nanomaterials and sensing platforms.
+            A complete publication list will be added soon.
+          </p>
+        </div>
+      </section>
+
+      <section id="foundations">
+        <div class="section-header">
+          <div class="section-number">05</div>
+          <h2>Foundations</h2>
+        </div>
+        <div class="card">
+          <p>
+            Before moving to Germany, I worked across engineering, technology and media-related projects.
+            These experiences strengthened my communication, project management and systems-thinking skills,
+            forming the foundation of my current research career.
+          </p>
+        </div>
+      </section>
+
+      <section id="contact">
+        <div class="section-header">
+          <div class="section-number">06</div>
+          <h2>Contact</h2>
+        </div>
+        <div class="contact-box">
+          <h3>Let’s connect</h3>
+          <p>
+            I am interested in semiconductor R&D, sensing platforms, nanotechnology and applied engineering opportunities.
+          </p>
+          <div class="contact-links">
+            <a href="mailto:taufhikomz@gmail.com">Email</a>
+            <a href="https://de.linkedin.com/in/taufhik" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="https://scholar.google.com/citations?user=m0S4NYUAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+            <a href="https://orcid.org/0009-0007-0053-4140" target="_blank" rel="noopener noreferrer">ORCID</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <h3>Taufhik Hossain Tonmoy</h3>
+      <p>Semiconductors • Microsystems • Sensors</p>
+      <div class="footer-links">
+        <a href="mailto:taufhikomz@gmail.com">Email</a>
+        <a href="https://de.linkedin.com/in/taufhik" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://scholar.google.com/citations?user=m0S4NYUAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+        <a href="https://orcid.org/0009-0007-0053-4140" target="_blank" rel="noopener noreferrer">ORCID</a>
+      </div>
+      <p>© 2026 Taufhik Hossain Tonmoy</p>
+    </footer>
+  </body>
+</html>
